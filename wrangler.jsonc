@@ -2,7 +2,7 @@
 {
   "name": "yt",
   "main": "worker/index.ts",
-  "compatibility_date": "2026-10-16",
+  "compatibility_date": "2026-11-30",
   "previews": {},
   "assets": {
     "directory": "./out",
