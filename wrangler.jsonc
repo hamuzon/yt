@@ -1,7 +1,8 @@
+
 {
   "name": "yt",
   "main": "worker/index.ts",
-  "compatibility_date": "2026-11-30",
+  "compatibility_date": "2026-12-06",
   "previews": {
     "observability": {
       "logs": {
@@ -14,9 +15,6 @@
         "enabled": true,
         "head_sampling_rate": 1,
         "persist": true
-      },
-      "issue_detection": {
-        "enabled": false
       }
     }
   },
@@ -47,6 +45,9 @@
       "enabled": true,
       "persist": true,
       "head_sampling_rate": 1
+    },
+    "issues": {
+      "enabled": false
     }
   }
 }
