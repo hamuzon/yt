@@ -1,9 +1,25 @@
-
 {
   "name": "yt",
   "main": "worker/index.ts",
-  "compatibility_date": "2026-10-16",
-  "previews": {},
+  "compatibility_date": "2026-11-30",
+  "previews": {
+    "observability": {
+      "logs": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "invocation_logs": true,
+        "persist": true
+      },
+      "traces": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "persist": true
+      },
+      "issue_detection": {
+        "enabled": false
+      }
+    }
+  },
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
